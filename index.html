@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="كنقلب على خدمة - منصة مغربية للبحث عن فرص العمل والتوظيف في جميع المدن والمجالات.">
+<title>كنقلب على خدمة | فرص العمل بالمغرب</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background: #f5f7fb;
+  color: #172033;
+  line-height: 1.8;
+}
+
+header {
+  background: #fff;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 12px #0001;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #087f5b;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  margin: 0 12px;
+}
+
+.hero {
+  background: linear-gradient(135deg,#087f5b,#064e3b);
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.hero h1 {
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.search {
+  max-width: 850px;
+  margin: auto;
+  background: white;
+  padding: 12px;
+  border-radius: 14px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.search input,
+.search select {
+  flex: 1;
+  min-width: 140px;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button {
+  background: #087f5b;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #066747;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 45px auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  font-size: 27px;
+  margin-bottom: 25px;
+}
+
+.jobs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+  gap: 20px;
+}
+
+.job {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #e5eaf0;
+  transition: .2s;
+}
+
+.job:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px #0001;
+}
+
+.job h3 {
+  color: #087f5b;
+  margin-bottom: 10px;
+}
+
+.job p {
+  color: #596579;
+  margin: 5px 0;
+}
+
+.tag {
+  display: inline-block;
+  background: #e4f6ee;
+  color: #087f5b;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  margin: 10px 0;
+}
+
+.job a {
+  display: inline-block;
+  margin-top: 12px;
+  text-decoration: none;
+  color: white;
+  background: #087f5b;
+  padding: 9px 18px;
+  border-radius: 8px;
+}
+
+.about {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  margin-top: 45px;
+}
+
+.about p {
+  color: #596579;
+}
+
+.cta {
+  background: #102b25;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  border-radius: 15px;
+  margin-top: 40px;
+}
+
+.cta h2 {
+  margin-bottom: 10px;
+}
+
+.cta a {
+  display: inline-block;
+  background: #16a36e;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 18px;
+}
+
+footer {
+  background: #172033;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 50px;
+}
+
+footer p {
+  color: #cbd5e1;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav a {
+    margin: 0 5px;
+    font-size: 14px;
+  }
+
+  .hero h1 {
+    font-size: 27px;
+  }
+
+  .search {
+    flex-direction: column;
+  }
+
+  .search input,
+  .search select {
+    width: 100%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🇲🇦 كنقلب على خدمة</div>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#jobs">فرص العمل</a>
+    <a href="#about">حول الموقع</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>قلب على خدمتك، وبدأ مستقبلك</h1>
+  <p>اكتشف فرص العمل في المغرب حسب المدينة والمجال</p>
+
+  <div class="search">
+    <input id="keyword" placeholder="شنو الخدمة اللي كتقلب عليها؟">
+    <select id="city">
+      <option value="">جميع المدن</option>
+      <option>الدار البيضاء</option>
+      <option>الرباط</option>
+      <option>مراكش</option>
+      <option>طنجة</option>
+      <option>فاس</option>
+      <option>أكادير</option>
+    </select>
+    <button onclick="searchJobs()">بحث عن عمل 🔍</button>
+  </div>
+</section>
+
+<main class="container" id="jobs">
+  <h2 class="section-title">💼 فرص العمل المتاحة</h2>
+
+  <div class="jobs" id="jobList">
+
+    <article class="job" data-city="الدار البيضاء" data-key="تقني كهرباء صيانة">
+      <h3>تقني كهرباء</h3>
+      <p>📍 الدار البيضاء</p>
+      <p>🏢 شركة للصيانة والتجهيزات</p>
+      <span class="tag">دوام كامل</span>
+      <p>مطلوب تقني كهرباء للعمل ضمن فريق الصيانة.</p>
+      <a href="mailto:contact@example.com?subject=طلب%20عمل%20تقني%20كهرباء">تقديم الطلب</a>
+    </article>
+
+    <article class="job" data-city="طنجة" data-key="عامل إنتاج مصنع">
+      <h3>عامل إنتاج</h3>
+      <p>📍 طنجة</p>
+      <p>🏢 وحدة صناعية</p>
+      <span class="tag">بدون خبرة</span>
+      <p>فرصة عمل في مجال الإنتاج والتصنيع.</p>
+      <a href="mailto:contact@example.com?subject=طلب%20عمل%20عامل%20إنتاج">تقديم الطلب</a>
+    </article>
+
+    <article class="job" data-city="الرباط" data-key="مساعد إداري مكتبي">
+      <h3>مساعد إداري</h3>
+      <p>📍 الرباط</p>
+      <p>🏢 شركة خدمات</p>
+      <span class="tag">دوام كامل</span>
+      <p>مطلوب مساعد إداري لتنظيم الملفات والوثائق.</p>
+      <a href="mailto:contact@example.com?subject=طلب%20عمل%20مساعد%20إداري">تقديم الطلب</a>
+    </article>
+
+    <article class="job" data-city="مراكش" data-key="عامل مطعم خدمة">
+      <h3>عامل في مطعم</h3>
+      <p>📍 مراكش</p>
+      <p>🏢 مطعم</p>
+      <span class="tag">خبرة مفضلة</span>
+      <p>فرصة عمل في مجال المطاعم والخدمات.</p>
+      <a href="mailto:contact@example.com?subject=طلب%20عمل%20مطعم">تقديم الطلب</a>
+    </article>
+
+  </div>
+
+  <p id="noResults" style="display:none;text-align:center;margin-top:25px">
+    لا توجد عروض مطابقة للبحث حاليا.
+  </p>
+
+  <section class="about" id="about">
+    <h2>حول منصة كنقلب على خدمة</h2>
+    <p>
+      منصة مغربية تهدف إلى تسهيل البحث عن فرص العمل
+      في جميع المدن والمجالات، وربط الباحثين عن العمل
+      بالشركات والمشغلين.
+    </p>
+    <p>هدفنا هو توفير فرص للجميع، سواء كانوا مبتدئين أو محترفين.</p>
+  </section>
+
+  <section class="cta">
+    <h2>عندك شركة وكتقلب على موظفين؟</h2>
+    <p>ساهم في توفير فرص العمل وشارك عروضك مع الباحثين عن العمل.</p>
+    <a href="mailto:contact@example.com?subject=نشر%20عرض%20عمل">نشر عرض عمل</a>
+  </section>
+</main>
+
+<footer>
+  <h3>🇲🇦 كنقلب على خدمة</h3>
+  <p>منصة فرص العمل والتوظيف في المغرب</p>
+  <p>© 2026 جميع الحقوق محفوظة</p>
+</footer>
+
+<script>
+function searchJobs() {
+  const keyword = document.getElementById("keyword").value.trim().toLowerCase();
+  const city = document.getElementById("city").value;
+  const jobs = document.querySelectorAll(".job");
+  let count = 0;
+
+  jobs.forEach(job => {
+    const text = job.innerText.toLowerCase();
+    const keys = job.dataset.key.toLowerCase();
+    const jobCity = job.dataset.city;
+
+    const matchKeyword = !keyword || text.includes(keyword) || keys.includes(keyword);
+    const matchCity = !city || jobCity === city;
+
+    if (matchKeyword && matchCity) {
+      job.style.display = "block";
+      count++;
+    } else {
+      job.style.display = "none";
+    }
+  });
+
+  document.getElementById("noResults").style.display =
+    count === 0 ? "block" : "none";
+}
+
+document.getElementById("keyword").addEventListener("input", searchJobs);
+document.getElementById("city").addEventListener("change", searchJobs);
+</script>
+
+</body>
+</html>
